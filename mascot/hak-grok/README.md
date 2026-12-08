@@ -1,6 +1,6 @@
 # Hak (Grok Bot edition)
 
-The original portrait is 512 × 512 pixels. The twelve poses are 1254 × 1254 pixels. Each is a PNG with a transparent background.
+The original portrait is 512 × 512 pixels. The nineteen poses are 1254 × 1254 pixels. Each is a PNG with a transparent background.
 
 | File | Pose | Preview |
 |---|---|---|
@@ -17,3 +17,10 @@ The original portrait is 512 × 512 pixels. The twelve poses are 1254 × 1254 pi
 | [`hak-alert.png`](hak-alert.png) | Alert | <img src="hak-alert.png" alt="Hak reacting to an exclamation mark" width="120" /> |
 | [`hak-fix.png`](hak-fix.png) | Repairing | <img src="hak-fix.png" alt="Hak holding a wrench in a low stance" width="120" /> |
 | [`hak-shield.png`](hak-shield.png) | Defending | <img src="hak-shield.png" alt="Hak bracing behind a shield" width="120" /> |
+| [`hak-slide.png`](hak-slide.png) | Sliding | <img src="hak-slide.png" alt="Hak sliding feet-first with his coat trailing" width="120" /> |
+| [`hak-sneak.png`](hak-sneak.png) | Tiptoeing | <img src="hak-sneak.png" alt="Hak creeping forward on tiptoe" width="120" /> |
+| [`hak-binoculars.png`](hak-binoculars.png) | Scouting | <img src="hak-binoculars.png" alt="Hak looking into the distance with binoculars" width="120" /> |
+| [`hak-read.png`](hak-read.png) | Reading | <img src="hak-read.png" alt="Hak reading an open handbook" width="120" /> |
+| [`hak-checklist.png`](hak-checklist.png) | Checklist | <img src="hak-checklist.png" alt="Hak checking a box on a clipboard" width="120" /> |
+| [`hak-coffee.png`](hak-coffee.png) | Coffee break | <img src="hak-coffee.png" alt="Hak holding a coffee mug" width="120" /> |
+| [`hak-good.png`](hak-good.png) | Thumbs up | <img src="hak-good.png" alt="Hak giving a thumbs up" width="120" /> |
