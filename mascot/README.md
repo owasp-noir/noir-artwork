@@ -1,6 +1,6 @@
 # Mascot (Hak)
 
-Mascot artwork for [Noir](https://github.com/owasp-noir/noir). The [Grok Bot edition](hak-grok/) includes the original portrait and six additional poses.
+Mascot artwork for [Noir](https://github.com/owasp-noir/noir). The [Grok Bot edition](hak-grok/) includes the original portrait and twelve additional poses.
 
 | File | Description | Preview |
 |---|---|---|

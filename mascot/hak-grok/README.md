@@ -1,6 +1,6 @@
 # Hak (Grok Bot edition)
 
-The original portrait is 512 × 512 pixels. The six poses are 1254 × 1254 pixels. Each is a PNG with a transparent background.
+The original portrait is 512 × 512 pixels. The twelve poses are 1254 × 1254 pixels. Each is a PNG with a transparent background.
 
 | File | Pose | Preview |
 |---|---|---|
@@ -11,3 +11,9 @@ The original portrait is 512 × 512 pixels. The six poses are 1254 × 1254 pixel
 | [`hak-inspect.png`](hak-inspect.png) | Inspecting | <img src="hak-inspect.png" alt="Hak holding a magnifying glass" width="120" /> |
 | [`hak-idea.png`](hak-idea.png) | Idea | <img src="hak-idea.png" alt="Hak with a light bulb" width="120" /> |
 | [`hak-celebrate.png`](hak-celebrate.png) | Celebrating | <img src="hak-celebrate.png" alt="Hak holding a trophy" width="120" /> |
+| [`hak-run.png`](hak-run.png) | Sprinting | <img src="hak-run.png" alt="Hak sprinting with his coat trailing behind" width="120" /> |
+| [`hak-jump.png`](hak-jump.png) | Jumping | <img src="hak-jump.png" alt="Hak leaping with wings outstretched" width="120" /> |
+| [`hak-high-five.png`](hak-high-five.png) | High five | <img src="hak-high-five.png" alt="Hak reaching out for a high five" width="120" /> |
+| [`hak-alert.png`](hak-alert.png) | Alert | <img src="hak-alert.png" alt="Hak reacting to an exclamation mark" width="120" /> |
+| [`hak-fix.png`](hak-fix.png) | Repairing | <img src="hak-fix.png" alt="Hak holding a wrench in a low stance" width="120" /> |
+| [`hak-shield.png`](hak-shield.png) | Defending | <img src="hak-shield.png" alt="Hak bracing behind a shield" width="120" /> |
