@@ -1,10 +1,10 @@
 # Mascot (Hak)
 
-Mascot artwork for [Noir](https://github.com/owasp-noir/noir). The [Grok Bot edition](hak-grok/) includes the original portrait and nineteen additional poses.
+The default Hak collection for [OWASP Noir](https://github.com/owasp-noir/noir) includes 26 transparent PNGs. The [Grok Bot edition](hak-grok/) is the separate collection used for the printed Hak stickers.
 
 | File | Description | Preview |
 |---|---|---|
-| [`hak.png`](hak.png) | Default (Standing) | <img src="hak.png" width="120" /> |
+| [`hak.png`](hak.png) | Default portrait | <img src="hak.png" width="120" /> |
 | [`hak-dev.png`](hak-dev.png) | Developer / Laptop | <img src="hak-dev.png" width="120" /> |
 | [`hak-hacker.png`](hak-hacker.png) | Multi-screen Terminal / Hacker | <img src="hak-hacker.png" width="120" /> |
 | [`hak-inspect.png`](hak-inspect.png) | Magnifying Glass / Inspection | <img src="hak-inspect.png" width="120" /> |
@@ -24,3 +24,9 @@ Mascot artwork for [Noir](https://github.com/owasp-noir/noir). The [Grok Bot edi
 | [`hak-map.png`](hak-map.png) | Explorer / Treasure Map | <img src="hak-map.png" width="120" /> |
 | [`hak-binoculars.png`](hak-binoculars.png) | Binoculars / Scouting | <img src="hak-binoculars.png" width="120" /> |
 | [`hak-back.png`](hak-back.png) | Back View / Logo Jacket | <img src="hak-back.png" width="120" /> |
+| [`hak-shield.png`](hak-shield.png) | Shield / Defense | <img src="hak-shield.png" alt="Hak holding a shield" width="120" /> |
+| [`hak-fix.png`](hak-fix.png) | Wrench / Maintenance | <img src="hak-fix.png" alt="Hak holding a wrench" width="120" /> |
+| [`hak-checklist.png`](hak-checklist.png) | Clipboard / Checklist | <img src="hak-checklist.png" alt="Hak marking a checklist" width="120" /> |
+| [`hak-present.png`](hak-present.png) | Lectern / Conference Talk | <img src="hak-present.png" alt="Hak speaking at a lectern" width="120" /> |
+| [`hak-celebrate.png`](hak-celebrate.png) | Trophy / Celebration | <img src="hak-celebrate.png" alt="Hak lifting a trophy" width="120" /> |
+| [`hak-alert.png`](hak-alert.png) | Warning Sign / Alert | <img src="hak-alert.png" alt="Hak pointing to a warning sign" width="120" /> |
