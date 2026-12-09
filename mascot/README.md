@@ -22,7 +22,7 @@ The default Hak collection for [OWASP Noir](https://github.com/owasp-noir/noir) 
 | [`hak-sleep.png`](hak-sleep.png) | Sleep / Tired / Zzz | <img src="hak-sleep.png" width="120" /> |
 | [`hak-run.png`](hak-run.png) | Running / Dash | <img src="hak-run.png" width="120" /> |
 | [`hak-map.png`](hak-map.png) | Explorer / Treasure Map | <img src="hak-map.png" width="120" /> |
-| [`hak-binoculars.png`](hak-binoculars.png) | Scouting with Goggles | <img src="hak-binoculars.png" alt="Hak adjusting his aviator goggles" width="120" /> |
+| [`hak-binoculars.png`](hak-binoculars.png) | Watching the Horizon | <img src="hak-binoculars.png" alt="Hak shades his eyes and looks into the distance" width="120" /> |
 | [`hak-back.png`](hak-back.png) | Back View / Logo Jacket | <img src="hak-back.png" width="120" /> |
 | [`hak-shield.png`](hak-shield.png) | Shield / Defense | <img src="hak-shield.png" alt="Hak holding a shield" width="120" /> |
 | [`hak-fix.png`](hak-fix.png) | Wrench / Maintenance | <img src="hak-fix.png" alt="Hak holding a wrench" width="120" /> |
